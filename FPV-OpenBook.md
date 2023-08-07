@@ -1,4 +1,4 @@
-It works.
+ A Docbook based Open Book for FPV Racer.
 
 # Participation
 
